@@ -1,6 +1,6 @@
 # kb-mcp — tiny FastMCP SSE/HTTP server over the Open WebUI knowledge base.
 # Build + push to home Harbor (LAN pulls), then digest-pin in values.yaml.
-FROM python:3.14-slim@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
+FROM python:3.15-slim@sha256:614f36057c9e5cc2d5e0f537d9e6986170e27bc010d05aefe969ab3e11da9f5f
 
 # This manifest owns the exact Python dependency closure. The versions match
 # the deployed digest recorded in values.yaml.
