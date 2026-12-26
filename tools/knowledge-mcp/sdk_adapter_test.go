@@ -37,6 +37,8 @@ func connectSDK(t *testing.T, service *toolService) *mcp.ClientSession {
 	return clientSession
 }
 
+// TestSDKAdapterHandshakeAndReusedToolContract drives the built server through
+// the SDK client and checks that its tools keep their exact citation fields.
 func TestSDKAdapterHandshakeAndReusedToolContract(t *testing.T) {
 	root := t.TempDir()
 	if output, err := exec.Command("git", "-C", root, "init", "-q").CombinedOutput(); err != nil {
