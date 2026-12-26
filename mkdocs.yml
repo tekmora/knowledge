@@ -88,3 +88,21 @@ validation:
     not_found: warn
     anchors: warn
     unrecognized_links: warn
+
+exclude_docs: |
+  /requirements.in
+  /requirements.txt
+  /adr/0000-template.md
+  /DESIGN-knowledge-substrate.md
+  /DESIGN-dogfood-provisioning.md
+  /awesome-mcp-connections.md
+
+nav:
+  - Home: index.md
+  - Start: getting-started.md
+  - Guide: development.md
+  - Reference: tools.md
+  - Decisions: adr/README.md
+  - Status: roadmap.md
+
+copyright: "Code © 2026 under EUPL-1.2 · Documentation under CC-BY-SA-4.0"

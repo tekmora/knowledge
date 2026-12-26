@@ -53,11 +53,15 @@ def resolve(link, page, docs, published, exists, base):
 
 
 class _Links(Treeprocessor):
+    """Rewrites the links and image sources of one rendered page."""
+
     def __init__(self, md, state):
+        """Keep the state that knows the page being rendered."""
         super().__init__(md)
         self.state = state
 
     def run(self, root):
+        """Rewrite every link and image source under root."""
         for tag, attribute in (("a", "href"), ("img", "src")):
             for element in root.iter(tag):
                 link = element.get(attribute)
@@ -69,6 +73,7 @@ class _State(Extension):
     """The page being rendered; MkDocs renders one page at a time."""
 
     def __init__(self, config):
+        """Read the paths and the forge address from the site configuration."""
         super().__init__()
         self.root = Path(config["config_file_path"]).resolve().parent
         self.docs = Path(config["docs_dir"]).resolve().relative_to(self.root).as_posix()
@@ -80,16 +85,19 @@ class _State(Extension):
         self.published = frozenset()
 
     def extendMarkdown(self, md):
+        """Register the processor to run before MkDocs checks the links."""
         # MkDocs resolves and checks links in its own processor at priority 0.
         md.treeprocessors.register(_Links(md, self), "repo_links", 1)
 
     def exists(self, path):
+        """Return "directory", "file" or None for a repository path."""
         target = self.root / path
         if target.is_dir():
             return "directory"
         return "file" if target.is_file() else None
 
     def rewrite(self, link):
+        """Return the link the site needs on the current page."""
         return resolve(link, self.page, self.docs, self.published, self.exists, self.base)
 
 
@@ -110,3 +118,23 @@ def on_page_markdown(markdown, page, config, files):  # pylint: disable=unused-a
     state.page = page.file.src_uri
     state.published = frozenset(f.src_uri for f in files if not f.inclusion.is_excluded())
     return markdown
+
+
+# The theme's script asks api.github.com for stars and forks of the repository
+# when it finds this marker, so every reader's browser would call another host.
+_REPOSITORY_FACTS = ' data-md-component="source"'
+
+
+def without_repository_facts(html):
+    """Return the page without the marker; the repository link itself stays."""
+    return html.replace(_REPOSITORY_FACTS, "")
+
+
+def on_post_page(output, page, config):  # pylint: disable=unused-argument
+    """Keep every built page free of requests to another host."""
+    return without_repository_facts(output)
+
+
+def on_post_template(output_content, template_name, config):  # pylint: disable=unused-argument
+    """Do the same for pages without Markdown, such as the 404 page."""
+    return without_repository_facts(output_content)
