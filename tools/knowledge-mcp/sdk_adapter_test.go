@@ -2,7 +2,7 @@ package main
 
 import (
 	"context"
-	"fmt"
+	"encoding/json"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -119,9 +119,11 @@ func TestSDKAdapterHandshakeAndReusedToolContract(t *testing.T) {
 	}
 	hits := evidenceStructured["results"].([]any)
 	span := hits[0].(map[string]any)["evidence"].(map[string]any)
-	// go-sdk 1.9 decodes numbers as json.Number, older releases as float64;
-	// the printed value is the same for both.
-	if span["span_id"] != retrievalID("evidence-span:", "a") || fmt.Sprint(span["raw_line_start"]) != "8" || span["payload_sha256"] != "sha256:"+strings.Repeat("c", 64) {
+	// go-sdk 1.9 decodes numbers as json.Number, older releases as float64.
+	// A string with the same digits stays an error.
+	line := span["raw_line_start"]
+	lineIsEight := line == float64(8) || line == json.Number("8")
+	if span["span_id"] != retrievalID("evidence-span:", "a") || !lineIsEight || span["payload_sha256"] != "sha256:"+strings.Repeat("c", 64) {
 		t.Fatalf("SDK adapter lost exact citation fields: %#v", span)
 	}
 }
