@@ -1,7 +1,7 @@
 # Archeion
 
 <!-- praetor:readme-governance:start -->
-[![HISS Adopted][praetor-hiss-badge]][praetor-hiss-agents]
+![HISS Adopted][praetor-hiss-badge]
 
 Praetor manages this repository's declared governance policy. This managed
 block records adoption state; it is not a verification certificate.
@@ -19,7 +19,6 @@ generated agent context against `AGENTS.md`.
 527 recorded infractions; audit forbids growth.
 
 [praetor-hiss-badge]: https://img.shields.io/badge/Standards-HISS%20Adopted%20(527%20baselined)-yellow
-[praetor-hiss-agents]: https://github.com/cordanaLLM/knowledge/blob/HEAD/AGENTS.md
 <!-- praetor:readme-governance:end -->
 
 The name Archeion (say *ar-KAY-on*) is the Greek *arkheion*: the public records office of a Greek city, where official records and evidence were kept.

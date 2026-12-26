@@ -9,6 +9,18 @@
 # gets no receipt: the job names the languages it could not verify and
 # admits the push; a root with either fails when its stages did not run.
 ---
+agent-checkpoint-tool:
+  commands:
+    checkpoint:
+      run: >-
+        sh .config/lefthook/python.sh -B .config/lefthook/scripts/checkpoint.py
+        --event tool --json --marker
+agent-checkpoint-stop:
+  commands:
+    checkpoint:
+      run: >-
+        sh .config/lefthook/python.sh -B .config/lefthook/scripts/checkpoint.py
+        --event stop --json --marker
 pre-commit:
   parallel: true
   commands:
@@ -47,11 +59,7 @@ pre-push:
   parallel: false
   commands:
     security:
-      run: >-
-        if command -v govulncheck >/dev/null 2>&1; then sh
-        .config/lefthook/engine.sh security govuln; else echo govulncheck is not
-        installed, install it with go install
-        golang.org/x/vuln/cmd/govulncheck@latest >&2; exit 1; fi
+      run: sh .config/lefthook/engine.sh security govuln
     secrets:
       run: >-
         if command -v gitleaks >/dev/null 2>&1; then sh
