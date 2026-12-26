@@ -20,3 +20,7 @@ htmlcov/
 .github/instructions/codacy.instructions.md
 .cursor/rules/codacy.mdc
 # END praetor private artifacts
+
+# Site build
+/site/
+/.cache/site-venv/
