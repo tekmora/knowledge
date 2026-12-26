@@ -2,6 +2,7 @@ package main
 
 import (
 	"context"
+	"encoding/json"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -36,6 +37,8 @@ func connectSDK(t *testing.T, service *toolService) *mcp.ClientSession {
 	return clientSession
 }
 
+// TestSDKAdapterHandshakeAndReusedToolContract drives the built server through
+// the SDK client and checks that its tools keep their exact citation fields.
 func TestSDKAdapterHandshakeAndReusedToolContract(t *testing.T) {
 	root := t.TempDir()
 	if output, err := exec.Command("git", "-C", root, "init", "-q").CombinedOutput(); err != nil {
@@ -116,7 +119,11 @@ func TestSDKAdapterHandshakeAndReusedToolContract(t *testing.T) {
 	}
 	hits := evidenceStructured["results"].([]any)
 	span := hits[0].(map[string]any)["evidence"].(map[string]any)
-	if span["span_id"] != retrievalID("evidence-span:", "a") || span["raw_line_start"] != float64(8) || span["payload_sha256"] != "sha256:"+strings.Repeat("c", 64) {
+	// go-sdk 1.9 decodes numbers as json.Number, older releases as float64.
+	// A string with the same digits stays an error.
+	line := span["raw_line_start"]
+	lineIsEight := line == float64(8) || line == json.Number("8")
+	if span["span_id"] != retrievalID("evidence-span:", "a") || !lineIsEight || span["payload_sha256"] != "sha256:"+strings.Repeat("c", 64) {
 		t.Fatalf("SDK adapter lost exact citation fields: %#v", span)
 	}
 }
