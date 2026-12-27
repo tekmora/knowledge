@@ -33,7 +33,8 @@ You can search a local worktree before you set up a registry.
 ## Start
 
 You need Go 1.26 or later and Git at `/usr/bin/git`.
-That path must be the program itself, not a symbolic link.
+That path must be the program itself: no symbolic link there or in `/usr` and
+`/usr/bin`.
 The server doesn’t build on native Windows.
 Replace the last path with your Git worktree.
 

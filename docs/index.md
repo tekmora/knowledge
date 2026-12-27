@@ -22,7 +22,7 @@ Check each answer against the file, lines and hash it cites.
 
 <div class="vx-hero__command" markdown>
 
-Build and run with Go 1.26 or later and Git
+Build and run with Go 1.26 or later and Git, not on native Windows
 
 ```bash
 git clone https://github.com/tekmora/knowledge
