@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 752 184"
+     role="img" aria-labelledby="title description">
+  <title id="title">From a Git worktree to a citation</title>
+  <desc id="description">
+    Archeion indexes selected tracked files. An agent sends a query over MCP.
+    Archeion ranks matching passages and returns the file, lines and hash.
+  </desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4"
+            orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 4 0 8Z" fill="#3b82f6"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M150 46H192"/>
+    <path d="M350 46H367Q379 46 379 58V80Q379 92 391 92H408"/>
+    <path d="M350 138H367Q379 138 379 126V104Q379 92 391 92H408"/>
+    <path d="M566 92H608"/>
+  </g>
+  <g fill="#111a35" stroke-width="2">
+    <rect x="4" y="12" width="146" height="68" rx="10" stroke="#06b6d4"/>
+    <rect x="194" y="12" width="156" height="68" rx="10" stroke="#3b82f6"/>
+    <rect x="194" y="104" width="156" height="68" rx="10" stroke="#06b6d4"/>
+    <rect x="410" y="58" width="156" height="68" rx="10" stroke="#3b82f6"/>
+    <rect x="610" y="58" width="138" height="68" rx="10" stroke="#8b5cf6"/>
+  </g>
+  <g fill="#e2e8f0" font-family="Inter, ui-sans-serif, sans-serif"
+     font-size="16" font-weight="600" text-anchor="middle">
+    <text x="77" y="52">Git worktree</text>
+    <text x="272" y="41">Index selected
+      <tspan x="272" dy="21">tracked files</tspan></text>
+    <text x="272" y="133">Agent query
+      <tspan x="272" dy="21">over MCP</tspan></text>
+    <text x="488" y="87">Rank matching
+      <tspan x="488" dy="21">passages</tspan></text>
+    <text x="679" y="87">File, lines
+      <tspan x="679" dy="21">and hash</tspan></text>
+  </g>
+</svg>
