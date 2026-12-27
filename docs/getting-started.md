@@ -2,6 +2,10 @@
 
 You need [Go 1.26 or later](../tools/knowledge-mcp/go.mod) and Git. The
 server [looks for Git](../tools/knowledge-mcp/git.go) at `/usr/bin/git`.
+The file must be the program itself. A symbolic link there, or in the path to
+it, is refused. The server doesn’t build on native Windows, because it starts
+Git in a Unix process group.
+
 You can search the Archeion checkout itself or another Git worktree.
 The server reads selected tracked files, including local edits.
 
