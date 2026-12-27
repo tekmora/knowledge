@@ -59,11 +59,14 @@ python3 -m pytest -q tools/knowledge-dogfood-evidence/tests/test_fail_closed.py
 python3 -m pytest -q apps/ai/kb-mcp/files/test_mcpo_proxy.py
 ```
 
-The [registry tests](../tools/knowledge-registry/tests/) also need the
-monorepo schemas under `knowledge/registry/schemas/` and `rpds-py==2026.6.3`.
+`make test` also runs the
+[registry tests](../tools/knowledge-registry/tests/) that work in this
+repository. Some of the others need the monorepo schemas under
+`knowledge/registry/schemas/` and the packages in
+[requirements-reviewed.txt](../tools/knowledge-registry/requirements-reviewed.txt).
 The [server tool tests](../apps/ai/kb-mcp/files/test_server_tools.py) use the
-container dependencies `fastmcp==3.4.2`, `httpx==0.28.1`, `mcp==1.28.1` and
-`starlette==1.3.1`.
+container dependencies in
+[requirements.lock](../apps/ai/kb-mcp/files/requirements.lock).
 
 ## Helm chart
 
