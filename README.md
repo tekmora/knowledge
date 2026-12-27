@@ -121,7 +121,7 @@ today and will apply to the first release and all later releases.
 | Fonts in [docs/assets/fonts/](docs/assets/fonts/) | `OFL-1.1` |
 | Upstream files and excerpts in the scorer-blind fixtures in [tools/knowledge-retrieval/testdata/](tools/knowledge-retrieval/testdata/) | `BSD-3-Clause` (Go), `Apache-2.0` (Kubernetes and Cilium) |
 
-[REUSE.toml](REUSE.toml) lists the 2026 copyright notice, other copyright
+[REUSE.toml](REUSE.toml) lists the 2026 copyright notices, other copyright
 holders and licences by path. [LICENSES/](LICENSES/) holds the licence texts.
 The [REUSE lint job](.github/workflows/licence.yml) checks each pull request.
 Run `reuse lint` for the same check locally.

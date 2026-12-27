@@ -80,7 +80,9 @@ under `src/`, `cmd/`, `internal/` or `pkg/` therefore says nothing about it.
 
 Some files are left out everywhere: lockfiles, keys and certificates, sealed
 secrets, Terraform variable files, and folders such as `testdata/`, `vendor/`
-and `node_modules/`. The [selection code](../tools/knowledge-mcp/knowledge.go)
+and `node_modules/`. The table leaves out a few older note folders under
+`.workingdir2/`, which are searched when they are tracked. The
+[selection code](../tools/knowledge-mcp/knowledge.go)
 holds the full list.
 
 ## Read the status

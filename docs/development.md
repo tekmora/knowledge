@@ -116,10 +116,7 @@ under the same ownership. The extraction kept the original paths at
 `origin/main` commit `1b8c489d46868ccf8103a144c250e5534f8d9ecf` on 2026-09-05.
 Earlier history remains in the source monorepo.
 
-The [public repository](https://github.com/tekmora/knowledge) contains the
-[README](../README.md), [Git ignore rules](../.gitignore) and
-[Gitea CI workflow](../.gitea/workflows/ci.yml). The original components
-retain these paths.
+The components keep their original paths:
 
 | Source path | Role |
 | --- | --- |
