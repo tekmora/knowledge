@@ -30,7 +30,8 @@ You can search a local worktree before you set up a registry.
 
 ## Start
 
-With Go and Git installed, replace the last path with your Git worktree.
+You need Go 1.26 or later and Git at `/usr/bin/git`.
+Replace the last path with your Git worktree.
 
 ```bash
 git clone https://github.com/tekmora/knowledge && cd knowledge/tools/knowledge-mcp

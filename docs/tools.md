@@ -13,7 +13,7 @@ has no README.
 | [`tools/knowledge-snapshot`](../tools/knowledge-snapshot/README.md) | Builds a content-addressed snapshot from a reviewed specification and a local mirror. It also drafts inventories, generates change packs and checks admission. |
 | [`tools/knowledge-evidence`](../tools/knowledge-evidence/README.md) | Checks reviewer signatures, the manifest and the raw objects for tampering. It maps each passage to the bytes in the original snapshot. |
 | [`tools/knowledge-retrieval`](../tools/knowledge-retrieval/README.md) | Builds a search index and ranks passages with BM25F. Hybrid experiments combine lexical and vector results with reciprocal rank fusion. Evaluation covers multiple domains, reference passages and blind queries. |
-| [`tools/knowledge-dogfood-evidence`](../tools/knowledge-dogfood-evidence/README.md) | Collects evidence from a running broker for checks such as citation accuracy, freshness, backup and rollback. The Python checks block admission when required proof is missing. |
+| [`tools/knowledge-dogfood-evidence`](../tools/knowledge-dogfood-evidence/README.md) | Collects evidence from a running broker for checks such as citation accuracy, freshness, backup and rollback. A signal it cannot read is recorded as `unavailable` with a reason, never as zero. |
 | [`tools/bench`](../tools/bench/sde/README.md) | Grades changes against sde-bench tasks that depend on earlier project decisions. |
 | [`tools/docs`](../tools/docs/repo_links.py) | Converts relative links to files outside the published site into repository links during the MkDocs build. |
 | [`tools/secrets`](../tools/secrets/gate/main.go) | Scans Git history, including merge commits, with Gitleaks and checks declared HISS-12 exceptions. |

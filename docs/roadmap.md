@@ -30,7 +30,7 @@ The design notes describe proposals. They do not set a release date.
 ## Retired chart
 
 The [kb-mcp Helm chart](../apps/ai/kb-mcp/README.md) remains as historical
-source. Its Python FastMCP server exposed an Open WebUI knowledge base and
-read-only research tools through MCPO, using SSE and Streamable HTTP.
+source. Its Python FastMCP server exposed an Open WebUI knowledge base,
+plus read-only research tools behind MCPO, using SSE and Streamable HTTP.
 The chart is retired. Use the [Go MCP server](../tools/knowledge-mcp/README.md)
 for new integrations.

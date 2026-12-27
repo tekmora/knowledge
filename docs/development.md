@@ -78,6 +78,21 @@ helm lint apps/ai/kb-mcp
 helm template kb-mcp apps/ai/kb-mcp > /dev/null
 ```
 
+## Documentation site
+
+Install the pinned packages in a virtual environment, run the link tests and
+build the site. The strict build fails on a broken link.
+
+```bash
+python3 -m venv .venv && . .venv/bin/activate
+pip install --require-hashes -r docs/requirements.txt
+python3 -m unittest discover -s tools/docs
+mkdocs build --strict
+```
+
+The [Docs site workflow](../.github/workflows/docs.yml) runs the last three
+commands on every pull request.
+
 ## Public tree check
 
 Keep home paths, private network addresses, former private host names and

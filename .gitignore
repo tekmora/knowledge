@@ -23,4 +23,5 @@ htmlcov/
 
 # Site build
 /site/
+/.venv/
 /.cache/site-venv/
