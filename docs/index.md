@@ -11,7 +11,8 @@ hide:
 
 # Archeion
 
-Give your coding agent read-only search over a Git worktree.
+Give your coding agent read-only search over the documentation,
+configuration and scripts in a Git worktree.
 Check each answer against the file, lines and hash it cites.
 
 [Get started](getting-started.md){ .md-button .md-button--primary }
@@ -45,8 +46,8 @@ go build -o archeion-knowledge-mcp .
    local server.
 2. [Search the worktree](getting-started.md#check-a-result) for a phrase you
    know.
-3. [Check coverage](getting-started.md#read-the-status) before you rely on
-   an empty result.
+3. [Check what the search covers](getting-started.md#what-the-search-covers)
+   before you rely on an empty result.
 
 </div>
 
@@ -64,7 +65,7 @@ go build -o archeion-knowledge-mcp .
 
 - **[MCP server](../tools/knowledge-mcp/README.md)**
 
-    Let your agent search tracked files and read the matching lines.
+    Let your agent search selected tracked files and read the matching lines.
 
 - **[Evidence compiler](../tools/knowledge-evidence/README.md)**
 

@@ -2,7 +2,8 @@
 
 # Archeion
 
-Archeion traces an agent’s answer to the file, line and hash behind it.
+Archeion is for people who run coding agents.
+It traces an agent’s answer to the file, line and hash behind it.
 
 [![Release: none yet](https://img.shields.io/badge/release-none_yet-94a3b8?style=for-the-badge&labelColor=111a35)](https://github.com/tekmora/knowledge/releases)
 [![public tree](https://img.shields.io/github/actions/workflow/status/tekmora/knowledge/public-tree.yml?branch=main&label=public%20tree&style=for-the-badge&labelColor=111a35)](https://github.com/tekmora/knowledge/actions/workflows/public-tree.yml)
@@ -16,7 +17,8 @@ Archeion traces an agent’s answer to the file, line and hash behind it.
 </div>
 
 It is a knowledge registry, a search engine and an MCP server.
-It’s for people who run coding agents and want to check their sources.
+The search covers [selected files](docs/getting-started.md#what-the-search-covers),
+mostly documentation, configuration and scripts. It isn’t a full code search.
 
 > **Status** — Build from source to search a Git worktree over MCP today.
 > The Go modules and Python scripts live under [tools/](tools/).
