@@ -119,7 +119,7 @@ precedence = "override"
 SPDX-FileCopyrightText = "2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)"
 SPDX-License-Identifier = "OFL-1.1"
 
-# Artwork rendered by https://github.com/plurano/design-system
+# Artwork rendered by https://github.com/plurano/lineamentum
 [[annotations]]
 path = ["docs/assets/brand/*.png"]
 precedence = "override"
