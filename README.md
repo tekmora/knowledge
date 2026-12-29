@@ -9,6 +9,11 @@ It traces an agent’s answer to the file, line and hash behind it.
 [![public tree](https://img.shields.io/github/actions/workflow/status/tekmora/knowledge/public-tree.yml?branch=main&label=public%20tree&style=for-the-badge&labelColor=111a35)](https://github.com/tekmora/knowledge/actions/workflows/public-tree.yml)
 [![Licence: EUPL-1.2](https://img.shields.io/badge/licence-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](LICENSE)
 
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/brand/readme-phone.png">
+  <img src="docs/assets/brand/readme.png" alt="Archeion’s archive of scrolls and a seal press">
+</picture>
+
 [Documentation](https://tekmora.github.io/knowledge/) ·
 [Get started](https://tekmora.github.io/knowledge/getting-started/) ·
 [Tools](https://tekmora.github.io/knowledge/tools/) ·
