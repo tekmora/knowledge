@@ -1,5 +1,5 @@
 <!-- markdownlint-disable MD013 -->
-# cordanaLLM/knowledge Agent Operating Harness
+# tekmora/knowledge Agent Operating Harness
 
 <!-- praetor:head -->
 

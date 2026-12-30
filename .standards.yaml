@@ -1,11 +1,11 @@
 ---
 version: 1
 repository:
-  owner: cordanaLLM
+  owner: tekmora
   name: knowledge
   visibility: ""
   description: ""
-  homepage: ""
+  homepage: "https://tekmora.github.io/knowledge/"
   topics: []
 profiles:
   - template-seed
