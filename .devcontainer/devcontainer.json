@@ -1,5 +1,5 @@
 {
-  "name": "cordanaLLM/knowledge",
+  "name": "tekmora/knowledge",
   "build": {
     "dockerfile": "Dockerfile.praetor",
     "context": "."
@@ -17,10 +17,10 @@
         "state": "source-bundle",
         "builderImage": "docker.io/library/golang@sha256:205c7636d74e0ffbe3d007162df7d74f859f5a8c8322dfb9f907977686c126cf",
         "baseImage": "mcr.microsoft.com/devcontainers/base@sha256:91eff046d5c12318fc98e59258982b87ba896c467427ed8b5dab5a02107a5db7",
-        "sourceSHA256": "sha256:1a70969a8a3f01adb29804a3067b8ceb0e2f711ede3e81c33ed13bfe253c645b",
-        "archiveSHA256": "sha256:1102626a30286fc1490c22a8df2870bf5c58dfb05eb29b549ed06855f3b6e25e",
-        "archiveParts": 8,
-        "dockerfileSHA256": "sha256:51f359d1accb07168d8c7189f7dc218ab95afa40f45b534bd5bc05d742b220c9"
+        "sourceSHA256": "sha256:7a3c8ea35fbad7d1b835f7a94d09be1fff858f103f0a2693241d6f2b83b73d1f",
+        "archiveSHA256": "sha256:77b23c8c4b0deb2f449619618b927f9441db69a150f66256e65570eb7d4f0fe9",
+        "archiveParts": 9,
+        "dockerfileSHA256": "sha256:98b079b19423913a30491752a4ff903538abf04ca3c6aaf4e9e96ff747e3952a"
       }
     },
     "vscode": {

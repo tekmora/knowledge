@@ -1,4 +1,4 @@
-# Paperclip Operating Rules (cordanaLLM/knowledge)
+# Paperclip Operating Rules (tekmora/knowledge)
 
 ## Operating Contract
 

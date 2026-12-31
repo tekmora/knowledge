@@ -1,8 +1,8 @@
-<!-- markdownlint-disable MD013 -->
+<!-- markdownlint-disable MD013 MD041 -->
 <!-- Compiled automatically by praetorctl compile-context from AGENTS.md. DO NOT EDIT DIRECTLY. -->
 
 <!-- markdownlint-disable MD013 -->
-# cordanaLLM/knowledge Agent Operating Harness
+# tekmora/knowledge Agent Operating Harness
 
 Before concluding any turn:
 
